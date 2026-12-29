@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة gpxpy للغة APL
 
 ملفات GPX. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gpxpy`.
